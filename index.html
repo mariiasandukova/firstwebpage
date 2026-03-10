@@ -1,0 +1,1457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exclusive Eid al-Fitr Offers – CuddlyNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --purple: #8557DE;
+      --purple-dark: #491E9E;
+      --purple-deep: #0A0418;
+      --pink: #E31C7C;
+      --pink-light: #EA529C;
+      --white: #FFFFFF;
+      --text-dark: #19171C;
+      --text-muted: #65606C;
+      --text-navy: #001329;
+      --rating-green: #223935;
+      --bg-light: #F7F7F8;
+      --border: #E8E6ED;
+      --max-w: 1320px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    /* ===== NAV ===== */
+    .nav {
+      background: var(--purple-deep);
+      height: 100px;
+      display: flex;
+      align-items: center;
+      padding: 0 clamp(16px, 5vw, 60px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-inner {
+      max-width: var(--max-w);
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .logo-icon {
+      width: 40px;
+      height: 35px;
+      background: linear-gradient(135deg, #A67EF0 0%, #6B3BBF 100%);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo-icon svg { width: 24px; height: 24px; }
+    .logo-text {
+      font-family: 'Poppins', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--white);
+      letter-spacing: -0.3px;
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .nav-btn {
+      height: 40px;
+      border-radius: 47px;
+      border: none;
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 16px;
+      background: var(--purple-deep);
+      color: var(--white);
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+    .nav-btn:hover { background: #1a0e3a; }
+    .nav-btn.white {
+      background: var(--white);
+      color: var(--text-muted);
+    }
+    .nav-btn.white:hover { background: #f0eef5; }
+    .nav-btn .counter {
+      background: var(--pink-light);
+      color: var(--white);
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    /* ===== ANCHOR NAV ===== */
+    .anchor-nav {
+      background: var(--purple);
+      height: 51px;
+      display: flex;
+      align-items: center;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 0 clamp(16px, 5vw, 60px);
+    }
+    .anchor-nav::-webkit-scrollbar { display: none; }
+    .anchor-nav-inner {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      min-width: max-content;
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+    .anchor-tab {
+      height: 50px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 16px;
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 400;
+      white-space: nowrap;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: border-color 0.2s;
+      text-decoration: none;
+    }
+    .anchor-tab.active {
+      font-weight: 600;
+      border-bottom-color: var(--white);
+    }
+    .anchor-tab:hover { border-bottom-color: rgba(255,255,255,0.5); }
+    .anchor-tab svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .anchor-tab.muted { color: rgba(255,255,255,0.55); }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(160deg, #2D1668 0%, #6B35C0 35%, #9B6BE0 60%, #C49AEE 85%, #E8D5FA 100%);
+      min-height: 480px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 60px clamp(16px, 5vw, 60px) 48px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=1440&q=80&fit=crop') center/cover no-repeat;
+      opacity: 0.25;
+    }
+    .hero-content { position: relative; z-index: 1; width: 100%; max-width: var(--max-w); }
+    .hero-title {
+      text-align: center;
+      font-size: clamp(22px, 4vw, 32px);
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 28px;
+    }
+
+    /* promo cards */
+    .promo-carousel {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 4px;
+    }
+    .promo-carousel::-webkit-scrollbar { display: none; }
+    .promo-card {
+      min-width: 300px;
+      max-width: 318px;
+      flex: 1;
+      background: var(--white);
+      border-radius: 12px;
+      display: flex;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+    }
+    .promo-card::before,
+    .promo-card::after {
+      content: '';
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      background: rgba(92,118,143,0.25);
+      border-radius: 50%;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .promo-card::before { left: -9px; }
+    .promo-card::after { right: -9px; }
+    .promo-left {
+      flex: 1;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .promo-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      background: var(--bg-light);
+      border-radius: 8px;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-dark);
+      width: fit-content;
+    }
+    .promo-desc {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-navy);
+      line-height: 1.4;
+    }
+    .promo-code {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .promo-right {
+      width: 100px;
+      padding: 12px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-left: 1px dashed var(--border);
+    }
+    .promo-discount {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+    .copy-btn {
+      background: var(--purple-deep);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.2s;
+    }
+    .copy-btn:hover { background: #1a0e3a; }
+    .hero-terms {
+      text-align: center;
+      color: rgba(255,255,255,0.75);
+      font-size: 12px;
+      margin-top: 20px;
+      line-height: 1.6;
+    }
+
+    /* ===== SECTION ===== */
+    .section {
+      padding: 60px clamp(16px, 5vw, 60px);
+    }
+    .section-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+    .section-header {
+      display: flex;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .section-heading {
+      font-size: clamp(24px, 3.5vw, 32px);
+      font-weight: 600;
+      color: var(--purple-dark);
+      line-height: 1.2;
+    }
+
+    /* city tabs */
+    .city-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-bottom: 28px;
+      padding-bottom: 2px;
+    }
+    .city-tabs::-webkit-scrollbar { display: none; }
+    .city-tab {
+      padding: 8px 18px;
+      border-radius: 100px;
+      border: 1.5px solid var(--border);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+      cursor: pointer;
+      white-space: nowrap;
+      background: var(--white);
+      transition: all 0.2s;
+    }
+    .city-tab.active {
+      background: var(--purple);
+      color: var(--white);
+      border-color: var(--purple);
+    }
+    .city-tab:hover:not(.active) { border-color: var(--purple); color: var(--purple); }
+
+    /* cards grid */
+    .cards-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    /* hotel card */
+    .hotel-card {
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--white);
+      box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+      transition: box-shadow 0.2s, transform 0.2s;
+      cursor: pointer;
+    }
+    .hotel-card:hover {
+      box-shadow: 0 8px 32px rgba(0,0,0,0.14);
+      transform: translateY(-2px);
+    }
+    .card-img {
+      height: 182px;
+      background: linear-gradient(135deg, #C7B2E8 0%, #8557DE 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .card-discount-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--pink-light);
+      color: var(--white);
+      padding: 4px 10px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .card-body {
+      padding: 14px 16px 16px;
+      background: var(--white);
+    }
+    .card-tags {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .rating-badge {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .rating-score {
+      background: var(--rating-green);
+      color: var(--white);
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 7px;
+    }
+    .rating-label {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .hotel-type-badge {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .stars { display: flex; gap: 2px; }
+    .star { color: #F5A623; font-size: 10px; }
+    .card-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 4px;
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-location {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+    .card-location svg { width: 14px; height: 14px; flex-shrink: 0; }
+    .card-pricing {
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+    }
+    .card-dates {
+      font-size: 13px;
+      font-weight: 600;
+      color: #1E2A3B;
+      margin-bottom: 4px;
+    }
+    .price-label { font-size: 13px; font-weight: 600; color: var(--pink); }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin: 2px 0;
+    }
+    .price-old {
+      font-size: 15px;
+      color: var(--text-muted);
+      text-decoration: line-through;
+    }
+    .price-new {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--pink);
+    }
+    .price-taxes {
+      font-size: 10px;
+      color: var(--text-muted);
+    }
+
+    /* ===== GUIDES SECTION ===== */
+    .guides-section {
+      background: var(--bg-light);
+      padding: 60px clamp(16px, 5vw, 60px);
+    }
+    .guides-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+    .guides-heading { font-size: clamp(22px, 3vw, 28px); font-weight: 600; color: var(--text-dark); }
+    .guides-sub { font-size: 14px; color: var(--text-muted); margin-top: 6px; margin-bottom: 24px; }
+
+    .article-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .article-card {
+      background: var(--white);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+      transition: box-shadow 0.2s, transform 0.2s;
+      cursor: pointer;
+    }
+    .article-card:hover {
+      box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+      transform: translateY(-2px);
+    }
+    .article-img {
+      height: 160px;
+      background: linear-gradient(135deg, #C7B2E8 0%, #8557DE 100%);
+      overflow: hidden;
+    }
+    .article-img img { width: 100%; height: 100%; object-fit: cover; }
+    .article-body { padding: 16px; }
+    .article-timing { font-size: 11px; color: var(--text-muted); margin-bottom: 6px; }
+    .article-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+    .read-more {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--purple);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .read-more:hover { color: var(--purple-dark); }
+
+    /* ===== WHY SECTION ===== */
+    .why-section {
+      background: linear-gradient(180deg, #DDD1F7 0%, #B98FFB 50%, #8557DE 100%);
+      padding: 60px clamp(16px, 5vw, 60px);
+    }
+    .why-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+    .why-heading {
+      font-size: clamp(22px, 3vw, 28px);
+      font-weight: 600;
+      color: var(--purple-dark);
+      margin-bottom: 36px;
+      text-align: center;
+    }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+    .why-card {
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .why-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--purple);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+    .why-icon svg { width: 26px; height: 26px; }
+    .why-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--purple-dark);
+      margin-bottom: 8px;
+    }
+    .why-desc { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--purple);
+      padding: 24px clamp(16px, 5vw, 60px);
+    }
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-link {
+      font-family: 'Lato', 'Inter', sans-serif;
+      font-size: 13px;
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+    }
+    .footer-link:hover { color: var(--white); }
+    .footer-copy {
+      font-size: 13px;
+      color: rgba(255,255,255,0.75);
+    }
+    .social-links { display: flex; gap: 12px; }
+    .social-link {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .social-link:hover { background: rgba(255,255,255,0.3); }
+    .social-link svg { width: 16px; height: 16px; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .nav { height: 70px; }
+      .nav-btn span { display: none; }
+      .nav-btn .label { display: none; }
+      .promo-card { min-width: 260px; }
+      .cards-row { grid-template-columns: 1fr 1fr; }
+      .section { padding: 40px 16px; }
+      .guides-section { padding: 40px 16px; }
+      .why-section { padding: 40px 16px; }
+    }
+    @media (max-width: 480px) {
+      .cards-row { grid-template-columns: 1fr; }
+      .article-grid { grid-template-columns: 1fr; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+    }
+
+    /* scroll behavior */
+    html { scroll-behavior: smooth; }
+
+    /* copy feedback */
+    .copy-btn.copied { background: #2a9d5c; }
+
+    /* section alt bg */
+    .section.alt { background: var(--white); }
+    .section.bg-soft { background: #FAF8FF; }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" fill="white" opacity="0.3"/>
+          <path d="M8 12C8 9.79 9.79 8 12 8s4 1.79 4 4-1.79 4-4 4-4-1.79-4-4z" fill="white"/>
+        </svg>
+      </div>
+      <span class="logo-text">CuddlyNest</span>
+    </a>
+    <div class="nav-right">
+      <button class="nav-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        <span class="label">List your property</span>
+      </button>
+      <button class="nav-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span>USD</span>
+      </button>
+      <button class="nav-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span class="counter">4</span>
+      </button>
+      <button class="nav-btn white">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Sign in
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== ANCHOR NAV ===== -->
+<nav class="anchor-nav">
+  <div class="anchor-nav-inner">
+    <a href="#eid-deals" class="anchor-tab active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.24h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+      Exclusive Eid Deals
+    </a>
+    <a href="#middle-east" class="anchor-tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      Middle East
+    </a>
+    <a href="#southeast-asia" class="anchor-tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      Southeast Asia
+    </a>
+    <a href="#europe" class="anchor-tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      Europe
+    </a>
+    <a href="#north-america" class="anchor-tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      North America
+    </a>
+    <a href="#guides" class="anchor-tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      Eid Travel Guides &amp; Inspiration
+    </a>
+    <a href="#" class="anchor-tab muted">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      Trending
+    </a>
+    <a href="#" class="anchor-tab muted">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      Top Destinations
+    </a>
+    <a href="#" class="anchor-tab muted">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      Categories
+    </a>
+    <a href="#" class="anchor-tab muted">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      Why book with us?
+    </a>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="eid-deals">
+  <div class="hero-content">
+    <h1 class="hero-title">Exclusive Eid al-Fitr Offers</h1>
+
+    <div class="promo-carousel">
+      <!-- Card 1 -->
+      <div class="promo-card">
+        <div class="promo-left">
+          <span class="promo-badge">🌐 Global (Stay + Flight)</span>
+          <p class="promo-desc">Enjoy special savings on flights and stays this EID</p>
+          <p class="promo-code">Promo code: <strong>EID12GLOBAL</strong></p>
+        </div>
+        <div class="promo-right">
+          <div class="promo-discount">12% off</div>
+          <button class="copy-btn" onclick="copyCode(this,'EID12GLOBAL')">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy
+          </button>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="promo-card">
+        <div class="promo-left">
+          <span class="promo-badge">✈️ Flights</span>
+          <p class="promo-desc">Enjoy special savings on flights this EID</p>
+          <p class="promo-code">Promo code: <strong>EID12FLY</strong></p>
+        </div>
+        <div class="promo-right">
+          <div class="promo-discount">12% off</div>
+          <button class="copy-btn" onclick="copyCode(this,'EID12FLY')">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy
+          </button>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="promo-card">
+        <div class="promo-left">
+          <span class="promo-badge">🏨 Stays</span>
+          <p class="promo-desc">Enjoy special savings on hotel stays this EID</p>
+          <p class="promo-code">Promo code: <strong>EID15STAY</strong></p>
+        </div>
+        <div class="promo-right">
+          <div class="promo-discount">15% off</div>
+          <button class="copy-btn" onclick="copyCode(this,'EID15STAY')">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy
+          </button>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="promo-card">
+        <div class="promo-left">
+          <span class="promo-badge">₿ Crypto Payment</span>
+          <p class="promo-desc">Enjoy exclusive EID savings when paying with crypto</p>
+          <p class="promo-code">Promo code: <strong>EID18CRYPTO</strong></p>
+        </div>
+        <div class="promo-right">
+          <div class="promo-discount">18% off</div>
+          <button class="copy-btn" onclick="copyCode(this,'EID18CRYPTO')">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <p class="hero-terms">*Limited to 1 redemption per user. Start: Monday, March 9, 2026 – 00:00 UTC &nbsp;·&nbsp; End: Monday, March 23, 2026 – 23:59 UTC</p>
+  </div>
+</section>
+
+<!-- ===== MIDDLE EAST ===== -->
+<section class="section bg-soft" id="middle-east">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2 class="section-heading">Middle East</h2>
+    </div>
+    <div class="city-tabs">
+      <button class="city-tab active">Abu Dhabi</button>
+      <button class="city-tab">Dubai</button>
+      <button class="city-tab">Riyadh</button>
+      <button class="city-tab">Jeddah</button>
+      <button class="city-tab">Doha</button>
+    </div>
+    <div class="cards-row">
+      <!-- Cards -->
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-21%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">7.2</span><span class="rating-label">Good</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Residence Inn by Marriott Abu Dhabi</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Abu Dhabi, UAE
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">18 Mar – 19 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$420</span>
+              <span class="price-new">280 USDT</span>
+            </div>
+            <div class="price-taxes">+$20 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-15%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">8.5</span><span class="rating-label">Excellent</span></div>
+            <div class="hotel-type-badge">Resort <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Jumeirah Al Naseem Dubai</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Dubai, UAE
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">20 Mar – 21 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$700</span>
+              <span class="price-new">450 USDT</span>
+            </div>
+            <div class="price-taxes">+$30 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-18%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">8.2</span><span class="rating-label">Excellent</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">The Ritz-Carlton Riyadh</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Riyadh, Saudi Arabia
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">22 Mar – 23 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$500</span>
+              <span class="price-new">350 USDT</span>
+            </div>
+            <div class="price-taxes">+$25 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-12%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">7.8</span><span class="rating-label">Very Good</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Marriott Marquis City Center Doha</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Doha, Qatar
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">24 Mar – 25 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$380</span>
+              <span class="price-new">240 USDT</span>
+            </div>
+            <div class="price-taxes">+$18 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOUTHEAST ASIA ===== -->
+<section class="section" id="southeast-asia">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2 class="section-heading">Southeast Asia</h2>
+    </div>
+    <div class="city-tabs">
+      <button class="city-tab active">Jakarta</button>
+      <button class="city-tab">Kuala Lumpur</button>
+      <button class="city-tab">Penang</button>
+      <button class="city-tab">Surabaya</button>
+      <button class="city-tab">Singapore</button>
+    </div>
+    <div class="cards-row">
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1519449556851-5720b33024e7?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-21%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">8.1</span><span class="rating-label">Excellent</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">The Mulia Jakarta</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Jakarta, Indonesia
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">18 Mar – 19 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$260</span>
+              <span class="price-new">180 USDT</span>
+            </div>
+            <div class="price-taxes">+$15 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1601628828688-632f38a5ee50?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-18%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">8.7</span><span class="rating-label">Excellent</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Mandarin Oriental Kuala Lumpur</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Kuala Lumpur, Malaysia
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">20 Mar – 21 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$300</span>
+              <span class="price-new">210 USDT</span>
+            </div>
+            <div class="price-taxes">+$18 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1563911302283-d2bc129e7570?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-15%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">7.9</span><span class="rating-label">Very Good</span></div>
+            <div class="hotel-type-badge">Resort <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Shangri-La Rasa Sayang Penang</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Penang, Malaysia
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">22 Mar – 23 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$220</span>
+              <span class="price-new">160 USDT</span>
+            </div>
+            <div class="price-taxes">+$12 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1529290130-4ca3753253ae?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-21%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">9.1</span><span class="rating-label">Superb</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Marina Bay Sands Singapore</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Singapore
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">24 Mar – 25 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$600</span>
+              <span class="price-new">420 USDT</span>
+            </div>
+            <div class="price-taxes">+$35 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EUROPE ===== -->
+<section class="section bg-soft" id="europe">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2 class="section-heading">Europe</h2>
+    </div>
+    <div class="city-tabs">
+      <button class="city-tab active">London</button>
+      <button class="city-tab">Birmingham</button>
+      <button class="city-tab">Paris</button>
+      <button class="city-tab">Berlin</button>
+      <button class="city-tab">Istanbul</button>
+    </div>
+    <div class="cards-row">
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1543158181-e6f9f6712055?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-15%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">8.4</span><span class="rating-label">Excellent</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">The Savoy London</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            London, UK
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">18 Mar – 19 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$550</span>
+              <span class="price-new">380 USDT</span>
+            </div>
+            <div class="price-taxes">+$28 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-21%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">8.9</span><span class="rating-label">Superb</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Le Meurice Paris</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Paris, France
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">20 Mar – 21 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$620</span>
+              <span class="price-new">430 USDT</span>
+            </div>
+            <div class="price-taxes">+$32 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-18%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">8.0</span><span class="rating-label">Excellent</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Çırağan Palace Kempinski Istanbul</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Istanbul, Turkey
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">22 Mar – 23 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$480</span>
+              <span class="price-new">320 USDT</span>
+            </div>
+            <div class="price-taxes">+$22 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-12%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">7.6</span><span class="rating-label">Good</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Hotel Adlon Kempinski Berlin</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Berlin, Germany
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">24 Mar – 25 Mar</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$350</span>
+              <span class="price-new">240 USDT</span>
+            </div>
+            <div class="price-taxes">+$20 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NORTH AMERICA ===== -->
+<section class="section" id="north-america">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2 class="section-heading">North America</h2>
+    </div>
+    <div class="city-tabs">
+      <button class="city-tab active">New York</button>
+      <button class="city-tab">Chicago</button>
+      <button class="city-tab">Houston</button>
+      <button class="city-tab">Toronto</button>
+      <button class="city-tab">Montreal</button>
+    </div>
+    <div class="cards-row">
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-21%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">7.2</span><span class="rating-label">Good</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Residence Inn by Marriott New York Manhattan/Times Square</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            New York, USA
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">18 Sept – 19 Sept</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$420</span>
+              <span class="price-new">280 USDT</span>
+            </div>
+            <div class="price-taxes">+$20 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1468824357306-a439d58ccb1c?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-15%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">8.5</span><span class="rating-label">Excellent</span></div>
+            <div class="hotel-type-badge">Resort <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Four Seasons Resort Maui at Wailea</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Maui, Hawaii
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">20 Sept – 21 Sept</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$700</span>
+              <span class="price-new">450 USDT</span>
+            </div>
+            <div class="price-taxes">+$30 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-18%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">7.5</span><span class="rating-label">Good</span></div>
+            <div class="hotel-type-badge">Hotel <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">Hilton Garden Inn San Francisco</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            San Francisco, California
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">24 Sept – 25 Sept</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$200</span>
+              <span class="price-new">140 USDT</span>
+            </div>
+            <div class="price-taxes">+$15 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1614267157481-ca2b81ac6fcc?w=600&q=80&fit=crop" alt="Hotel" loading="lazy" />
+          <span class="card-discount-badge">-21%</span>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <div class="rating-badge"><span class="rating-score">8.2</span><span class="rating-label">Excellent</span></div>
+            <div class="hotel-type-badge">Resort <span class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></span></div>
+          </div>
+          <div class="card-name">The Ritz-Carlton, Maui</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Maui, Hawaii
+          </div>
+          <div class="card-pricing">
+            <div class="card-dates">26 Sept – 27 Sept</div>
+            <div class="price-label">Price for 1 night:</div>
+            <div class="price-row">
+              <span class="price-old">$500</span>
+              <span class="price-new">350 USDT</span>
+            </div>
+            <div class="price-taxes">+$30 taxes and fees</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRAVEL GUIDES ===== -->
+<section class="guides-section" id="guides">
+  <div class="guides-inner">
+    <h2 class="guides-heading">Eid Travel Guides &amp; Inspiration 🌙</h2>
+    <p class="guides-sub">Explore top destinations, cultural highlights, and must-visit spots during the Eid festivities</p>
+    <div class="city-tabs" style="margin-bottom: 28px;">
+      <button class="city-tab active">🇦🇪 UAE</button>
+      <button class="city-tab">🇹🇷 Turkey</button>
+      <button class="city-tab">🇲🇾 Malaysia</button>
+      <button class="city-tab">🇸🇦 Saudi Arabia</button>
+      <button class="city-tab">🇶🇦 Qatar</button>
+    </div>
+    <div class="article-grid">
+      <div class="article-card">
+        <div class="article-img">
+          <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=600&q=80&fit=crop" alt="Travel guide" loading="lazy" />
+        </div>
+        <div class="article-body">
+          <div class="article-timing">⏱ 8 min read</div>
+          <div class="article-title">The best places to travel according to your zodiac sign</div>
+          <a href="#" class="read-more">Read more →</a>
+        </div>
+      </div>
+
+      <div class="article-card">
+        <div class="article-img">
+          <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=600&q=80&fit=crop" alt="Barcelona" loading="lazy" />
+        </div>
+        <div class="article-body">
+          <div class="article-timing">⏱ 6 min read</div>
+          <div class="article-title">Barcelona travel guide: when to go and what to visit in the city</div>
+          <a href="#" class="read-more">Read more →</a>
+        </div>
+      </div>
+
+      <div class="article-card">
+        <div class="article-img">
+          <img src="https://images.unsplash.com/photo-1518638150340-f706e86654de?w=600&q=80&fit=crop" alt="Mexico" loading="lazy" />
+        </div>
+        <div class="article-body">
+          <div class="article-timing">⏱ 5 min read</div>
+          <div class="article-title">Fun facts about Mexico: 50 things you may not know</div>
+          <a href="#" class="read-more">Read more →</a>
+        </div>
+      </div>
+
+      <div class="article-card">
+        <div class="article-img">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80&fit=crop" alt="Sustainable travel" loading="lazy" />
+        </div>
+        <div class="article-body">
+          <div class="article-timing">⏱ 7 min read</div>
+          <div class="article-title">The smart guide to sustainable travel and ecotourism</div>
+          <a href="#" class="read-more">Read more →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CUDDLYNEST ===== -->
+<section class="why-section">
+  <div class="why-inner">
+    <h2 class="why-heading">Why travellers choose CuddlyNest</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <div class="why-title">Lower fees. Better value.</div>
+        <div class="why-desc">User-first pricing that saves you more.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m8 21 4-4 4 4"/><path d="M10 9l2 2 4-4"/></svg>
+        </div>
+        <div class="why-title">AI finds the best rates.</div>
+        <div class="why-desc">Smart technology working for your wallet.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10a10 10 0 0 1 0-20zm0 0v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"/></svg>
+        </div>
+        <div class="why-title">Pay your way – even with crypto.</div>
+        <div class="why-desc">Avoid FX markups and extra bank fees.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="#" class="footer-link">Privacy policy</a>
+      <a href="#" class="footer-link">Terms &amp; conditions</a>
+      <a href="#" class="footer-link">Cookie policy</a>
+    </div>
+    <span class="footer-copy">© 2025 CuddlyNest.</span>
+    <div class="social-links">
+      <a href="#" class="social-link" aria-label="Twitter">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="#" class="social-link" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="#" class="social-link" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // City tabs toggle
+  document.querySelectorAll('.city-tabs').forEach(group => {
+    group.querySelectorAll('.city-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        group.querySelectorAll('.city-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+      });
+    });
+  });
+
+  // Anchor nav active state on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const anchorTabs = document.querySelectorAll('.anchor-tab[href^="#"]');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        anchorTabs.forEach(tab => {
+          tab.classList.remove('active');
+          if (tab.getAttribute('href') === '#' + entry.target.id) {
+            tab.classList.add('active');
+          }
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+  sections.forEach(s => observer.observe(s));
+
+  // Copy promo code
+  function copyCode(btn, code) {
+    navigator.clipboard.writeText(code).then(() => {
+      const original = btn.innerHTML;
+      btn.textContent = 'Copied!';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.innerHTML = original;
+        btn.classList.remove('copied');
+      }, 2000);
+    });
+  }
+</script>
+
+</body>
+</html>
